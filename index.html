@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="btn">Envoyer un signal</button>
+
+<script>
+  document.getElementById('btn')
+    .addEventListener('click', () => {
+      window.parent.postMessage(
+        {
+          type: 'SIGNAL',
+          payload: 'Bouton cliqué !'
+        },
+        '*'
+      );
+    });
+</script>
+
+</body>
+</html>
